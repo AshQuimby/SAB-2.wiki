@@ -2,6 +2,7 @@
 Open the launcher, or run the jar if you're doing it manually. <br>
 If you haven't installed the game yet or are out-of-date click Check for Updates. <br>
 If you haven't downloaded the example mod and mod toolkit, click Set up Mods to install just the toolkit (the example mod will still have to be downloaded off of the GitHub). <br>
+<br>
 Click play to make sure everything's working. <br>
 If it isn't working try to debug, if that still doesn't work get in contact with me or a_viper or someone else who knows the backend. <br>
 If you haven't already, download the examplemod and put it in mods/productions. <br>
