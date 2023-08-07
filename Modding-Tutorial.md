@@ -29,7 +29,7 @@ Change the example mod to your liking, files are commented to explain what they 
 If you know java this step should be significantly easier. <br>
 If you don't, It might be a bit more difficult, but imo it's pretty intuitive, I learned java by making the original SAB and C# from making Terraria mods after all. <br>
 <br>
-When referencing an asset (music, sound, or image (yes music and sounds are treated different internally)) you must put your mod's namespace followed by a colon before the asset name (folders do not matter, the modloader ignores them). <br>
+When referencing an asset (music, sound, or image (yes music and sounds are treated different internally)) you must put your mod's namespace followed by a colon before the asset name, ex: "example_mod:poopy_man.png" (folders do not matter, the modloader ignores them). <br>
 To reference a vanilla asset, look through the sab_2/assets folder and just put in the name of the image/sound/music in the method with the appropriate extension. <br>
 <br>
 To do more complicated things, either 1) know java or 2) download the SAB 2 source and steal code <br>
